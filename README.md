@@ -3,11 +3,15 @@
 </p>
 
 <p align="center">
-  Estudante de Tecnologia · Desenvolvimento de Software · Banco de Dados · Sistemas Web e Mobile<br>
-  Brazil<sup>BR</sup>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph.svg">
+    <img alt="Gráfico de contribuições estilo Pac-Man" src="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph.svg">
+  </picture>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/-ENG.%20DE%20SOFTWARE-E8773C?style=for-the-badge" alt="Eng. de Software" />
   <a href="https://github.com/jpedro-swe">
     <img src="https://img.shields.io/badge/GitHub-jpedro--swe-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
@@ -29,22 +33,15 @@
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Gráfico de contribuições estilo Pac-Man" src="https://raw.githubusercontent.com/jpedro-swe/jpedro-swe/pacman-output/pacman-contribution-graph.svg">
-</picture>
-
----
-
 ## 👨‍💻 Sobre mim
 
 Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir em desenvolvimento de software, modelagem de bancos de dados e arquitetura de aplicações.
 
 - 🎓 Estudando desenvolvimento de software e fundamentos de programação
-- 🗃️ Interesse em bancos de dados, análise de sistemas e tratamento de dados
+- 🗃️ Interesse em bancos de dados (MySQL), análise de sistemas e tratamento de dados
 - 🌐 Foco em desenvolvimento **web** e **mobile**
 - 🌱 Aprendendo agora: **.NET MAUI**, estruturas de dados e boas práticas de POO
+- 🔭 Em andamento: apps mobile com .NET MAUI e evolução do **Plantinder**
 - 📂 Sempre criando projetos novos para fortalecer meu portfólio
 
 ---
@@ -55,7 +52,7 @@ Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir 
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -64,7 +61,7 @@ Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir 
 
 **Banco de dados**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Frameworks e plataformas**
 
@@ -84,14 +81,14 @@ Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir 
 
 ## 📌 Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Plantinder](https://github.com/jpedro-swe/Plantinder) | Plataforma que conecta quem quer doar uma planta com quem quer adotar | HTML, CSS, JavaScript |
-| [maui-pdm](https://github.com/jpedro-swe/maui-pdm) | Projetos de desenvolvimento mobile com .NET MAUI | C#, .NET MAUI |
-| [Analise_Projeto_Sistema](https://github.com/jpedro-swe/Analise_Projeto_Sistema) | Análise e modelagem de sistemas (UML, requisitos) | Documentação, UML |
-| [Estruturas-de-Dados](https://github.com/jpedro-swe/Estruturas-de-Dados) | Implementações de listas, pilhas, filas, árvores etc. | Python |
-| [POO](https://github.com/jpedro-swe/POO) | Exercícios e projetos de Programação Orientada a Objetos | Java |
-| [Web-Programming](https://github.com/jpedro-swe/Web-Programming) | Projetos de desenvolvimento web | HTML, CSS, JavaScript, PHP |
+| Projeto | Descrição | Tecnologias | Demo |
+|---|---|---|---|
+| [🌱 Plantinder](https://github.com/jpedro-swe/Plantinder) | Plataforma que conecta quem quer doar uma planta com quem quer adotar | HTML, CSS, JavaScript | [Ver online](https://jpedro-swe.github.io/Plantinder/) |
+| [📱 maui-pdm](https://github.com/jpedro-swe/maui-pdm) | Projetos de desenvolvimento mobile com .NET MAUI | C#, .NET MAUI | — |
+| [🧩 Analise_Projeto_Sistema](https://github.com/jpedro-swe/Analise_Projeto_Sistema) | Análise e modelagem de sistemas (UML, requisitos) | Documentação, UML | — |
+| [🗂️ Estruturas-de-Dados](https://github.com/jpedro-swe/Estruturas-de-Dados) | Implementações de listas, pilhas, filas, árvores etc. | Python | — |
+| [☕ POO](https://github.com/jpedro-swe/POO) | Exercícios e projetos de Programação Orientada a Objetos | Java | — |
+| [🌐 Web-Programming](https://github.com/jpedro-swe/Web-Programming) | Projetos de desenvolvimento web | HTML, CSS, JavaScript, PHP | — |
 
 ---
 
@@ -102,12 +99,8 @@ Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jpedro-swe&theme=tokyonight" alt="Top Languages" />
 </p>
 
-## 💬 Filosofia
-
-> "Aprendo construindo: cada projeto é uma chance de melhorar e transformar ideias em soluções reais."
-
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jpedro-swe&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=7d6a9f&style=for-the-badge" alt="Contador de visualizações" />
+  <img src="https://komarev.com/ghpvc/?username=jpedro-swe&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=3b78c4&style=for-the-badge" alt="Contador de visualizações" />
 </p>
