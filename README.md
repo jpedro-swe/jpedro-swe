@@ -2,7 +2,7 @@
 
 <p align="center">
   Estudante de Tecnologia · Desenvolvimento de Software · Banco de Dados · Sistemas Web e Mobile<br>
-  (https://img.shields.io/badge/disciplina-eng.%20de%20software-orange?style=for-the-badge)](#-sobre-o-repositório)
+  Brazil<sup>BR</sup>
 </p>
 
 <p align="center">
