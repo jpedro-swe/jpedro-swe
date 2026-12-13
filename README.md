@@ -1,4 +1,6 @@
-<h1 align="center">Olá, eu sou João Pedro 👋</h1>
+<p align="center">
+  <img src="./header.svg" alt="João Pedro — Estudante de Desenvolvimento" width="100%" />
+</p>
 
 <p align="center">
   Estudante de Tecnologia · Desenvolvimento de Software · Banco de Dados · Sistemas Web e Mobile<br>
@@ -103,3 +105,9 @@ Gosto de construir soluções práticas e aprender fazendo. Meu foco é evoluir 
 ## 💬 Filosofia
 
 > "Aprendo construindo: cada projeto é uma chance de melhorar e transformar ideias em soluções reais."
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jpedro-swe&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=7d6a9f&style=for-the-badge" alt="Contador de visualizações" />
+</p>
